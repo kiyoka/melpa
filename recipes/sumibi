@@ -1,0 +1,4 @@
+(deferred
+  :repo "kiyoka/Sumibi"
+  :fetcher github
+  :files ("emacs/*.el"))
