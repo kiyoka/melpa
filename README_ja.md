@@ -314,6 +314,7 @@ rsync -avz --delete rsync://melpa.org/packages-stable/ releases/
 *MELPA* とは、もし簡潔な表現が好きでなければ、*Milkypostman's ELPA* または *Milkypostman's Experimental Lisp Package Archive* の略称です。
 
 [CONTRIBUTING.org]: CONTRIBUTING.org
+[CONTRIBUTING_ja.org]: CONTRIBUTING_ja.org
 [MELPA]:            https://melpa.org/
 [MELPA Stable]:     https://stable.melpa.org/
 [`package-build`]:  https://github.com/melpa/package-build/
