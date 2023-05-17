@@ -72,6 +72,7 @@ MELPAのメンテナーはMELPA Stableを自身で使用しておらず、その
 ## 貢献方法
 
 [CONTRIBUTING.org]ドキュメントを見てください。
+[CONTRIBUTING_ja.org]ドキュメントを見てください。(こちらは日本語バージョンです)
 
 ## レシピフォーマット
 
