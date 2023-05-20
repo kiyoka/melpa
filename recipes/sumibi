@@ -1,4 +1,4 @@
-(deferred
-  :repo "kiyoka/Sumibi"
-  :fetcher github
-  :files ("emacs/*.el"))
+(sumibi
+ :fetcher github
+ :repo "kiyoka/Sumibi"
+ :files ("emacs/sumibi.el"))
